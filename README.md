@@ -20,6 +20,12 @@ cd top-plan
 ./scripts/install.sh
 ```
 
+To also append the scoped auto-recall rule to existing global instruction files (`~/.gemini/GEMINI.md`, `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`) idempotently:
+
+```bash
+./scripts/install.sh --with-rule
+```
+
 Ensure `~/.local/bin` is on your `PATH`.
 
 ## Usage
