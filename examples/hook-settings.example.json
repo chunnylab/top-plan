@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "name": "top-plan-recall",
+            "type": "command",
+            "command": "command -v top-plan >/dev/null 2>&1 && top-plan || true",
+            "timeout": 3000
+          }
+        ]
+      }
+    ]
+  }
+}
